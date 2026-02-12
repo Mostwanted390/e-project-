@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\controllers\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:controllers\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\models\\bouquet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:models\\bouquet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\migrations\\20260127145112_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:migrations\\20260127145112_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\models\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:models\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|c:\\users\\administrator\\downloads\\project\\e_project\\java florist\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC8A5C7-C298-4A83-8E42-78CC55C70A11}|java florist.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Controllers\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Controllers\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Controllers\\AppDbContext.cs",
+              "RelativeToolTip": "Controllers\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T15:20:18.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T15:18:42.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAIIDAAAAAAAAAAAowKIDAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-11T11:35:23.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-27T14:34:37.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T14:34:37.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAjwBkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T14:34:37.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bouquet.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\Bouquet.cs",
+              "RelativeDocumentMoniker": "Models\\Bouquet.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\Bouquet.cs",
+              "RelativeToolTip": "Models\\Bouquet.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADgvw4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T14:34:37.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260127145112_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Migrations\\20260127145112_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260127145112_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Migrations\\20260127145112_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260127145112_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T14:51:13.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "mydbcontext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\mydbcontext.cs",
+              "RelativeDocumentMoniker": "Models\\mydbcontext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\mydbcontext.cs",
+              "RelativeToolTip": "Models\\mydbcontext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T14:34:37.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Controllers\\CartController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAewBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T14:34:37.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAewB8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T14:34:37.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "Models\\Message.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\project\\E_project\\java florist\\Models\\Message.cs",
+              "RelativeToolTip": "Models\\Message.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIA5wA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T14:34:37.568Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
